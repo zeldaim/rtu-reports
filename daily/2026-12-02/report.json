@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "collected_at": "2026-12-01T19:31:24Z",
+ "collected_at": "2026-12-01T19:37:43Z",
  "status": "amber",
  "reasons": [
   {
@@ -31,7 +31,14 @@
  ],
  "next_actions": [
   {
-   "text": "RTU_SERVER_URL, RTU_OPERATOR_TOKEN, RTU_SITE 설정 필요. 설정 후 다시 검토.",
+   "text": "운영 커널의 취약점을 확인하고, 필요한 조치를 취해야 한다.",
+   "evidence": [
+    "E-KERNEL-KEV-AFFECTED",
+    "E-KERNEL-VERSION"
+   ]
+  },
+  {
+   "text": "RTU 서버 설정을 완료하여 근거를 확인해야 한다.",
    "evidence": [
     "M-SERVER"
    ]
@@ -39,7 +46,7 @@
  ],
  "rejected": [
   {
-   "text": "근거를 못 가져온 출처가 1개 있어, 해당 부분은 판단하지 않았다(E-SERVER).",
+   "text": "또한, 출처가 확인되지 않은 근거가 1개 있어, 해당 부분은 판단하지 않았다(E-SERVER).",
    "evidence": [
     "M-SERVER"
    ],

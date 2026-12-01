@@ -29,11 +29,12 @@
 
 ## 다음 조치
 
-- RTU_SERVER_URL, RTU_OPERATOR_TOKEN, RTU_SITE 설정 필요. 설정 후 다시 검토. `M-SERVER`
+- 운영 커널의 취약점을 확인하고, 필요한 조치를 취해야 한다. `E-KERNEL-KEV-AFFECTED` `E-KERNEL-VERSION`
+- RTU 서버 설정을 완료하여 근거를 확인해야 한다. `M-SERVER`
 
 ## 확인하지 못한 것
 
 - `M-SERVER` RTU_SERVER_URL · RTU_OPERATOR_TOKEN · RTU_SITE 미설정 (서버 운영 근거 없음)
 
-_엔진: local:qwen2.5:7b-instruct · 문장 3개 중 검증 거부 1개
-  - 거부: 근거를 못 가져온 출처가 1개 있어, 해당 부분은 판단하지 않았다(E-SERVER). → 빠진 근거를 인용하며 숫자를 씀_
+_엔진: local:qwen2.5:7b-instruct · 문장 4개 중 검증 거부 1개
+  - 거부: 또한, 출처가 확인되지 않은 근거가 1개 있어, 해당 부분은 판단하지 않았다(E-SERVER). → 빠진 근거를 인용하며 숫자를 씀_
