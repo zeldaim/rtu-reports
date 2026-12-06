@@ -1,0 +1,120 @@
+{
+ "collected_at": "2026-12-06T22:51:06Z",
+ "date": "2026-12-07",
+ "items": [
+  {
+   "id": "E-CI-TESTS-RESULT",
+   "source": "ci",
+   "label": "최신 시험 실행 결과",
+   "value": "success"
+  },
+  {
+   "id": "E-CI-TESTS-SHA",
+   "source": "ci",
+   "label": "시험한 커밋",
+   "value": "3756ec5"
+  },
+  {
+   "id": "E-CI-TESTS-PASSED",
+   "source": "ci",
+   "label": "통과한 시험 수",
+   "value": 795
+  },
+  {
+   "id": "E-CI-TESTS-SKIPPED",
+   "source": "ci",
+   "label": "건너뛴 시험 묶음",
+   "value": "없음"
+  },
+  {
+   "id": "E-SEC-RESULT",
+   "source": "ci",
+   "label": "최신 보안 파이프라인 결과",
+   "value": "failure"
+  },
+  {
+   "id": "M-SEC-VULN",
+   "source": "ci",
+   "missing": true,
+   "why": "vulns.json 아티팩트 없음"
+  },
+  {
+   "id": "E-KERNEL-VERSION",
+   "source": "ci",
+   "label": "대조한 운영 커널",
+   "value": "6.18.33"
+  },
+  {
+   "id": "E-KERNEL-KEV-TOTAL",
+   "source": "ci",
+   "label": "KEV 커널 CVE 수",
+   "value": 32
+  },
+  {
+   "id": "E-KERNEL-KEV-AFFECTED",
+   "source": "ci",
+   "label": "운영 커널에 해당하는 KEV 커널 CVE",
+   "value": 2
+  },
+  {
+   "id": "E-SEC-FALCO-RULES",
+   "source": "ci",
+   "label": "Falco 룰 검증",
+   "value": "ok"
+  },
+  {
+   "id": "M-NUCLEI",
+   "source": "ci",
+   "missing": true,
+   "why": "nuclei_summary.json 아티팩트 없음"
+  },
+  {
+   "id": "E-REPO-COMMITS-24H",
+   "source": "repo",
+   "label": "최근 24시간 커밋 수",
+   "value": 13
+  },
+  {
+   "id": "E-REPO-HEAD",
+   "source": "repo",
+   "label": "현재 커밋",
+   "value": "b6d0fc4"
+  },
+  {
+   "id": "E-API-COUNT",
+   "source": "repo",
+   "label": "API-BOM 의 API 수",
+   "value": 10
+  },
+  {
+   "id": "E-API-UNAUTH",
+   "source": "repo",
+   "label": "인증 없는 API 수",
+   "value": 1
+  },
+  {
+   "id": "E-KISA-EVIDENCE",
+   "source": "repo",
+   "label": "증거가 있는 KISA 항목 수 (118개 중)",
+   "value": 16
+  },
+  {
+   "id": "E-KISA-UNIX",
+   "source": "repo",
+   "label": "그중 Unix(U-) 항목",
+   "value": 2
+  },
+  {
+   "id": "E-DEPS-OPEN-PRS",
+   "source": "deps",
+   "label": "열린 Dependabot PR 수",
+   "value": 3
+  },
+  {
+   "id": "M-SERVER",
+   "source": "server",
+   "missing": true,
+   "why": "RTU_SERVER_URL · RTU_OPERATOR_TOKEN · RTU_SITE 미설정 (서버 운영 근거 없음)"
+  }
+ ]
+}
